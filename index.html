@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tresor.io — Software engineering student, developer and IT support enthusiast based in Kigali, Rwanda.">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>Tresor.io | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="navbar">
+      <a class="brand" href="#home" aria-label="Tresor.io home">Tresor<span>.io</span><i></i></a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+      <nav id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+
+        <!-- Theme switch -->
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <span id="themeIcon">☀</span>
+        
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES <span class="mono">/ KIGALI, RWANDA</span></p>
+          <h1>Building useful<br>things with <span>code.</span></h1>
+          <p class="hero-text">Hey, I'm Tresor — a software engineering student who enjoys building practical digital solutions, solving technical problems and learning how things work.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="button button-quiet" href="#contact">Get in touch <span>→</span></a>
+          </div>
+          <div class="hero-meta"><span>SOFTWARE ENGINEERING</span><span class="meta-line"></span><span>DEVELOPMENT · IT SUPPORT</span></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <div class="photo-top"><span>SOFTWARE ENGINEER</span><span>● LIVE</span></div>
+            <img id="profileImage" src="assets/Tresor.png" alt="Tresor profile photo">
+            <input id="photoInput" type="file" accept="image/*" hidden>
+          </div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="hero-index">01 <span>/ 05</span></div>
+          <div class="hero-stamp">T<span>.</span></div>
+        </div>
+
+        <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-label"><span>01 / ABOUT</span><span class="label-rule"></span></div>
+        <div class="about-grid">
+          <h2>Curious mind.<br><span>Practical builder.</span></h2>
+          <div class="about-copy">
+            <p class="lead">I like turning ideas and everyday problems into straightforward digital solutions.</p>
+            <p>I'm Tresor, a software engineering student at the University of Lay Adventists of Kigali (UNILAK), Rwanda. I work across programming, databases and hands-on computer troubleshooting.</p>
+            <p>I'm always improving my skills, learning from real projects and looking for opportunities to contribute, collaborate and grow.</p>
+            <div class="about-facts">
+              <div><strong>Kigali</strong><small>BASED IN RWANDA</small></div>
+              <div><strong>Software</strong><small>ENGINEERING</small></div>
+              <div><strong>Always</strong><small>LEARNING</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-label"><span>02 / TOOLKIT</span><span class="label-rule"></span></div>
+        <div class="section-heading">
+          <h2>Tools I work <span>with.</span></h2>
+          <p>A growing toolkit for building, troubleshooting and delivering useful work.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><h3>Programming</h3><p>Java · JavaScript · Python · C++ · C#</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><h3>Web development</h3><p>HTML · CSS · JavaScript · PHP</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><h3>Databases</h3><p>SQL · MySQL · Database design</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><h3>Tools & support</h3><p>Git · Linux · Microsoft Office · PC troubleshooting</p></article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-label"><span>03 / SELECTED WORK</span><span class="label-rule"></span></div>
+        <div class="section-heading">
+          <h2>Things I've <span>worked on.</span></h2>
+          <p>A selection of software projects, practical builds and concepts from my learning journey.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-featured">
+            <div class="project-art art-queue"><span class="art-tag">01 / SYSTEM CONCEPT</span><div class="queue-ui"><div class="queue-bar"></div><div class="queue-big">#024</div><div class="queue-lines"><i></i><i></i><i></i></div></div></div>
+            <div class="project-info"><div class="project-topline"><h3>Online Queue Management System</h3><span>01</span></div><p>A proposed system to help university and college administrative offices organize queues and improve service flow.</p><div class="tags"><span>Research</span><span>Web development</span><span>System design</span></div></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-school"><span class="art-tag">02 / JAVA + MYSQL</span><div class="school-ui"><b>STUDENT</b><strong>REGISTRATION</strong><small>COURSES · PAYMENTS · APPROVALS</small><div class="school-line"></div></div></div>
+            <div class="project-info"><div class="project-topline"><h3>School Registration System</h3><span>02</span></div><p>A desktop application for managing students, courses, registrations, payments and academic approvals.</p><div class="tags"><span>Java</span><span>MySQL</span><span>NetBeans</span></div></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-asset"><span class="art-tag">03 / PHP + MYSQL</span><div class="asset-ui"><div class="asset-icon">▦</div><b>ASSET<br>FLOW</b><small>TRACK · MANAGE · REPORT</small></div></div>
+            <div class="project-info"><div class="project-topline"><h3>AssetFlow</h3><span>03</span></div><p>A lightweight asset tracking project focused on recording and managing organizational assets.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>Web app</span></div></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-isoko"><span class="art-tag">04 / WEB PROJECT</span><div class="isoko-ui"><span>ISOKO</span><strong>LOCAL<br>MARKETPLACE</strong><i>DISCOVER · CONNECT</i></div></div>
+            <div class="project-info"><div class="project-topline"><h3>ISOKO</h3><span>04</span></div><p>A marketplace web project built with a local development stack, using PHP and a MySQL database.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>XAMPP</span></div></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-queue"><span class="art-tag">05 / WEB PROJECT</span><div class="queue-ui"><div class="queue-bar"></div><div class="queue-big">SMART</div><div class="queue-lines"><i></i><i></i><i></i></div></div></div>
+            <div class="project-info"><div class="project-topline"><h3>SmartQue</h3><span>05</span></div><p>A queue-management project exploring ways to make service requests and waiting processes more organized.</p><div class="tags"><span>Web development</span><span>JavaScript</span></div></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-school"><span class="art-tag">06 / JAVA PROJECT</span><div class="school-ui"><b>STUDENT</b><strong>COURSES</strong><small>ENROLL · MANAGE · TRACK</small><div class="school-line"></div></div></div>
+            <div class="project-info"><div class="project-topline"><h3>Student Course Registration</h3><span>06</span></div><p>A student registration application focused on course selection and academic registration workflows.</p><div class="tags"><span>Java</span><span>MySQL</span><span>NetBeans</span></div></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-asset"><span class="art-tag">07 / APPLICATION</span><div class="asset-ui"><div class="asset-icon">§</div><b>AMATEGEKO<br>APP</b><small>ORGANIZE · ACCESS</small></div></div>
+            <div class="project-info"><div class="project-topline"><h3>AmategekoApp</h3><span>07</span></div><p>A digital application project focused on organizing information and making it easier to access.</p><div class="tags"><span>Application development</span><span>Database</span></div></div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-isoko"><span class="art-tag">08 / PERSONAL BRAND</span><div class="isoko-ui"><span>TRESOR.IO</span><strong>MY DIGITAL<br>SPACE</strong><i>BUILD · CREATE · LEARN</i></div></div>
+            <div class="project-info"><div class="project-topline"><h3>Tresor.io Portfolio</h3><span>08</span></div><p>A personal website showcasing my skills, selected projects, experience and professional journey.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+        </div>
+        <p class="project-note">Some entries are concepts or learning projects. Add repository links, screenshots and live demos as each project becomes ready to share.</p>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-label"><span>04 / EXPERIENCE</span><span class="label-rule"></span></div>
+        <div class="experience-grid">
+          <h2>Learning by<br><span>doing.</span></h2>
+          <div class="timeline">
+            <article><span class="timeline-dot"></span><small>TECHNICAL SUPPORT</small><h3>Computer troubleshooting</h3><p>Hands-on experience diagnosing laptop and software issues, helping users get back to work and explaining solutions clearly.</p></article>
+            <article><span class="timeline-dot"></span><small>EDUCATION</small><h3>Software Engineering · UNILAK</h3><p>Building a foundation in software development, programming, databases and problem solving.</p></article>
+            <article><span class="timeline-dot"></span><small>COMMUNITY</small><h3>Technology & youth engagement</h3><p>Interested in technology communities, collaboration and opportunities to learn from other builders.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="section-label"><span>05 / CONTACT</span><span class="label-rule"></span></div>
+        <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
+        <h2>Let's make<br><span>something useful.</span></h2>
+        <p class="contact-copy">I'm open to connecting about software projects, internships, junior opportunities and technical support work.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:uwayezujmtreasure@gmail.com">Email me <span>↗</span></a>
+          <a class="social-link" href="https://github.com/Treasurethe1st" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a class="social-link" href="https://www.linkedin.com/in/uwayezu-tresor-95b648321/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="social-link" href="https://www.instagram.com/tresor_io/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          <a class="social-link" href="https://wa.me/250793519445" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>
+          <a class="social-link" href="https://web.facebook.com/profile.php?id=100054868060996" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        </div>
+        <footer>
+          <a class="brand" href="#home">Tresor<span>.io</span><i></i></a>
+          <span>DESIGNED & BUILT WITH INTENTION.</span>
+          <a href="#home">BACK TO TOP ↑</a>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
